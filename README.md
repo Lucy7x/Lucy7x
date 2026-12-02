@@ -33,6 +33,6 @@ hobbyista de front-end fazendo projetos por diversão.
 
 [![X](https://img.shields.io/badge/@quartz7k-111111?style=flat-square&logo=x&logoColor=white)](https://x.com/quartz7k)
 [![Discord](https://img.shields.io/badge/quartz7k-111111?style=flat-square&logo=discord&logoColor=5865f2)](https://discord.com/users/1213505861952212993)
-[![Instagram](https://img.shields.io/badge/@quartz7k-111111?style=flat-square&logo=instagram&logoColor=e1306c)](https://www.instagram.com/quartz7k/)
+[![Instagram](https://img.shields.io/badge/@quxrtz7k-111111?style=flat-square&logo=instagram&logoColor=e1306c)](https://www.instagram.com/quartz7k/)
 [![Spotify](https://img.shields.io/badge/spotify-111111?style=flat-square&logo=spotify&logoColor=1db954)](https://open.spotify.com/user/31wejol2227edlq4dcnqc5uuspfu)
 [![Straw Page](https://img.shields.io/badge/straw%20page-111111?style=flat-square&logo=cachet&logoColor=white)](https://quartz7k.straw.page/)
